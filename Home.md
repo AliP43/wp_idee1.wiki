@@ -3,15 +3,13 @@
 3. Initial Questions
 4. Sources
 
-###  About Me
+##  About Me
 
-***
 
 Hello,
 my name is Ali and i study
 
 
-###  Project Idea
+##  Project Idea
 
-***
-1. 
+Las Vegas Sphere
